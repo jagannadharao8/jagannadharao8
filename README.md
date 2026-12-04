@@ -1,32 +1,129 @@
-# Jalla Jagannadharao
-B.Tech CSE (AI & ML), 2026 · Raghu Engineering College · CGPA 8.6
+<p align="center">
+  <img src="assets/recruiter-banner.svg" alt="Jalla Jagannadharao — Applied AI, Machine Learning and Python; open to opportunities" width="960">
+</p>
 
-I build Python applications using machine learning, retrieval and APIs. I am seeking junior Python/backend or applied AI roles and paid internships, and can relocate across India.
+<h1 align="center">Hi, I'm Jalla Jagannadharao</h1>
+<p align="center"><strong>AI/ML Engineer (early career) · Python Developer · M.Tech AI & ML student</strong></p>
+<p align="center">Visakhapatnam, India · Open to full-time roles and paid internships · Willing to relocate</p>
 
-[Portfolio](https://jagannadharao8.github.io) · [LinkedIn](https://linkedin.com/in/jallajagannadharao) · [Email](mailto:jallajagannadharao@gmail.com)
+<p align="center">
+  <a href="https://jagannadharao8.github.io"><strong>🌐 Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://jagannadharao8.github.io/resume.pdf"><strong>📄 Résumé</strong></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/jallajagannadharao"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:jallajagannadharao@gmail.com"><strong>✉️ Email me</strong></a>
+</p>
 
-## Selected projects
-| Project | Work demonstrated | Current verification |
-| --- | --- | --- |
-| [AI Research Assistant](https://github.com/jagannadharao8/ai-research-agent) | Python, TF-IDF and optional FAISS retrieval, document extraction, citation review, Streamlit | 26 Python/UI tests; live answers, web retrieval, report downloads and two-document isolation verified |
-| [Misinformation Evidence Assistant](https://github.com/jagannadharao8/Fake-news-detection-using-GENAI-ML-DL-XAI) | FastAPI, model integrations, evidence retrieval, text attribution | 27 offline policy/API/configuration/SDK tests passed; deployed text/PDF/input checks verified; live image-only and matching/mismatching text-image assessments verified via Groq |
-| [Income Classification Explorer](https://github.com/jagannadharao8/Employee-Salary-Prediction) | scikit-learn pipelines, XGBoost, cross-validation, SHAP | Verified UCI Adult data; corrected split: ROC-AUC 0.9207, accuracy 85.29% on 9,758 held-out rows; artifacts verified |
+---
 
-## Skills
-Python, SQL, C · Pandas, NumPy, scikit-learn, XGBoost, TensorFlow · FastAPI, Streamlit, Git, Docker · FAISS, sentence embeddings, RAG and model API integration.
+### What I build
+
+I turn machine-learning and generative-AI concepts into Python applications with practical interfaces, reproducible evaluation and clear limitations. My interests include retrieval-augmented generation (RAG), model integration, explainable AI and backend engineering.
+
+**Recruiters:** Start with the projects below. Each links to the source, setup instructions and evidence rather than just screenshots.
+
+## Featured engineering projects
+
+### 01 · [AI Research Assistant](https://github.com/jagannadharao8/ai-research-agent)
+**Generative AI · RAG · Python · Streamlit**
+
+Document-based Q&A and web-assisted research with source retrieval, citation review and downloadable reports.
+
+- Implemented PDF/DOCX extraction, TF-IDF retrieval and optional FAISS semantic retrieval.
+- Built session-private caching and Markdown, Word and PDF exports.
+- Recorded 26 Python/UI tests and a separate real-provider routing-and-answer check.
+
+[Explore source and setup](https://github.com/jagannadharao8/ai-research-agent#readme) · [Provider test evidence](https://github.com/jagannadharao8/ai-research-agent/actions/runs/40712070700)
+
+<details><summary><b>See engineering workflow</b></summary>
+
+Document or query → extraction / routing → retrieval → answer generation → citation review → report export.
+
+The project documents retrieval limitations and provider configuration. Citation review is not proof of factual truth.
+</details>
+
+### 02 · [Misinformation Evidence Assistant](https://github.com/jagannadharao8/Fake-news-detection-using-GENAI-ML-DL-XAI)
+**FastAPI · NLP · GenAI · Explainable AI**
+
+An evidence-oriented prototype integrating text classification, retrieved evidence and cloud vision models.
+
+- Designed a shared decision policy for the API and evidence card, including an explicit Uncertain outcome.
+- Added provider validation, bounded retries and safe abstention for unavailable vision services.
+- Recorded 27 offline policy/API/configuration/SDK tests and live text/image checks in November 2026.
+
+[Explore source](https://github.com/jagannadharao8/Fake-news-detection-using-GENAI-ML-DL-XAI#readme) · [Open demo](https://jagannadharao8-fake-news-detection.hf.space/) · [Vision verification](docs/vision-restoration-2026-11-23.md)
+
+<details><summary><b>See engineering workflow</b></summary>
+
+Input validation → text/model analysis → evidence retrieval → decision policy → verdict and explanation.
+
+This is an educational decision-support prototype; it does not establish factual truth or image authenticity.
+</details>
+
+### 03 · [Income Classification Explorer](https://github.com/jagannadharao8/Employee-Salary-Prediction)
+**scikit-learn · XGBoost · SHAP · Model evaluation**
+
+A reproducible classification pipeline for historical UCI Adult census income categories.
+
+| Held-out ROC-AUC | Held-out accuracy | Test records |
+| :---: | :---: | :---: |
+| **0.9207** | **85.29%** | **9,758** |
+
+- Compared Logistic Regression and XGBoost using training-only cross-validation.
+- Preserved the fitted model, evaluation artifacts and dataset provenance.
+- Added model explanations and a Streamlit exploration interface.
+
+[Explore source](https://github.com/jagannadharao8/Employee-Salary-Prediction#readme) · [Evaluation record](https://github.com/jagannadharao8/Employee-Salary-Prediction/blob/main/docs/evaluation-2026-10-28.json) · [Dataset attribution](https://github.com/jagannadharao8/Employee-Salary-Prediction/blob/main/DATASET_ATTRIBUTION.md)
+
+<details><summary><b>See engineering workflow</b></summary>
+
+Data preparation → stratified split → training-only cross-validation → model selection → held-out evaluation → SHAP explanations.
+
+Metrics apply to the documented historical census split, not real-world hiring or individual salary predictions.
+</details>
+
+### 04 · [Developer Portfolio](https://jagannadharao8.github.io)
+Responsive portfolio and downloadable résumé featuring project evidence and technical experience.
+
+[Visit portfolio](https://jagannadharao8.github.io) · [Source code](https://github.com/jagannadharao8/jagannadharao8.github.io)
+
+---
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Programming | Python · SQL · C |
+| Machine learning | scikit-learn · XGBoost · TensorFlow · Pandas · NumPy |
+| Generative AI | RAG · FAISS · sentence embeddings · model API integration |
+| Applications | FastAPI · Streamlit |
+| Engineering | Git · GitHub Actions · Docker · regression testing |
 
 ## Education
-- B.Tech CSE (AI & ML), Raghu Engineering College, 2023–2026; lateral entry; CGPA 8.6.
-- Diploma in Mechanical Engineering, Sanketika Polytechnic College, 2020–2023; CGPA 8.5.
 
-## Internships and training
+- **M.Tech — Artificial Intelligence & Machine Learning**, currently pursuing.
+- **B.Tech — CSE (AI & ML)**, Raghu Engineering College, 2023–2026 · CGPA **8.6**.
+- **Diploma — Mechanical Engineering**, Sanketika Polytechnic College, 2020–2023 · CGPA **8.5**.
+
+<details><summary><b>Internships and training</b></summary>
+
 - AI/ML virtual programme — Edunet Foundation, AICTE / IBM SkillsBuild, June–July 2025.
 - Machine Learning Internship — Talent Lad, February–May 2025.
 - AI/ML virtual programme — EduSkills, April–June 2024.
 
-Programme names and certificates should be read as training-provider credentials, not direct employment at a sponsoring technology company. Project repositories document implementation; performance claims require reproducible evaluation evidence.
+Training-provider credentials do not imply employment at sponsoring companies.
+</details>
 
-## Verification evidence
-[Vision restored and account-update plan — 23 November 2026](docs/vision-restoration-2026-11-23.md).
+<details><summary><b>Technical verification and audit history</b></summary>
 
-[Latest follow-up — 23 November 2026](docs/verification-2026-11-23.md) · [Full project audit — 28 October 2026](docs/verification-2026-10-28.md).
+- [Vision restoration — 23 November 2026](docs/vision-restoration-2026-11-23.md)
+- [Dataset and integration follow-up — 23 November 2026](docs/verification-2026-11-23.md)
+- [Full project audit — 28 October 2026](docs/verification-2026-10-28.md)
+
+These are dated checks, not a guarantee of current hosted-service availability.
+</details>
+
+## Let's connect
+
+I'm interested in **AI/ML Engineer, Generative AI Engineer, Python Developer and junior backend roles**. I welcome remote and on-site opportunities across India.
+
+[Email me](mailto:jallajagannadharao@gmail.com) · [LinkedIn](https://linkedin.com/in/jallajagannadharao) · [Download résumé](https://jagannadharao8.github.io/resume.pdf)
