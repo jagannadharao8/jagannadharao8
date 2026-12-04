@@ -15,6 +15,10 @@
 
 ---
 
+<p align="center">
+  <a href="#featured-engineering-projects">Projects</a> · <a href="#technical-toolkit">Skills</a> · <a href="#education">Education</a> · <a href="#lets-connect">Contact</a>
+</p>
+
 ### What I build
 
 I turn machine-learning and generative-AI concepts into Python applications with practical interfaces, reproducible evaluation and clear limitations. My interests include retrieval-augmented generation (RAG), model integration, explainable AI and backend engineering.
@@ -22,6 +26,23 @@ I turn machine-learning and generative-AI concepts into Python applications with
 **Recruiters:** Start with the projects below. Each links to the source, setup instructions and evidence rather than just screenshots.
 
 ## Featured engineering projects
+
+<p align="center">
+<a href="https://github.com/jagannadharao8/ai-research-agent"><img src="assets/project-research.svg" width="48%" alt="AI Research Assistant — explore source"></a>
+<a href="https://github.com/jagannadharao8/Fake-news-detection-using-GENAI-ML-DL-XAI"><img src="assets/project-evidence.svg" width="48%" alt="Misinformation Evidence Assistant — explore source"></a>
+<a href="https://github.com/jagannadharao8/Employee-Salary-Prediction"><img src="assets/project-income.svg" width="48%" alt="Income Classification Explorer — explore source"></a>
+<a href="https://jagannadharao8.github.io"><img src="assets/project-portfolio.svg" width="48%" alt="Developer Portfolio — visit website"></a>
+</p>
+
+### Recruiter quick guide
+
+| If you're hiring for... | Start here |
+| --- | --- |
+| Generative AI / RAG | [AI Research Assistant](#01--ai-research-assistant) |
+| Python / backend engineering | [Misinformation Evidence Assistant](#02--misinformation-evidence-assistant) |
+| Machine learning / data science | [Income Classification Explorer](#03--income-classification-explorer) |
+| General technical screening | [Résumé](https://jagannadharao8.github.io/resume.pdf) · [Portfolio](https://jagannadharao8.github.io) |
+
 
 ### 01 · [AI Research Assistant](https://github.com/jagannadharao8/ai-research-agent)
 **Generative AI · RAG · Python · Streamlit**
@@ -32,7 +53,7 @@ Document-based Q&A and web-assisted research with source retrieval, citation rev
 - Built session-private caching and Markdown, Word and PDF exports.
 - Recorded 26 Python/UI tests and a separate real-provider routing-and-answer check.
 
-[Explore source and setup](https://github.com/jagannadharao8/ai-research-agent#readme) · [Provider test evidence](https://github.com/jagannadharao8/ai-research-agent/actions/runs/40712070700)
+[Explore source and setup](https://github.com/jagannadharao8/ai-research-agent#readme) · [Hosted demo](https://jagannadharao-ai-research-agent.streamlit.app) · [Provider test evidence](https://github.com/jagannadharao8/ai-research-agent/actions/runs/40712070700)
 
 <details><summary><b>See engineering workflow</b></summary>
 
@@ -97,6 +118,13 @@ Responsive portfolio and downloadable résumé featuring project evidence and te
 | Generative AI | RAG · FAISS · sentence embeddings · model API integration |
 | Applications | FastAPI · Streamlit |
 | Engineering | Git · GitHub Actions · Docker · regression testing |
+
+## Engineering approach
+
+- **Evaluate:** hold out test data and document reproducible model results.
+- **Build:** connect models to practical Python interfaces and APIs.
+- **Test:** add regression tests for failure paths, input validation and provider boundaries.
+- **Communicate:** make limitations explicit and link directly to implementation evidence.
 
 ## Education
 
